@@ -1,0 +1,301 @@
+{
+  "title": "How to play Monster Defender",
+  "end_text": "You are ready! Press Enter to start playing, or Esc to go back to the menu.",
+  "steps": [
+    {
+      "title": "Welcome",
+      "text": "Welcome to Monster Defender! Watch this short demo to learn how to play. Press P at any time to try each move yourself.",
+      "goal": "continue",
+      "lead": 0.5,
+      "hold": 4.5
+    },
+    {
+      "title": "Move",
+      "text": "Move with W, A, S, D or the arrow keys.",
+      "goal": "move",
+      "lead": 1.5,
+      "demo": [
+        {
+          "do": "move",
+          "direction": "right",
+          "seconds": 1.0
+        },
+        {
+          "do": "move",
+          "direction": "down",
+          "seconds": 0.8
+        },
+        {
+          "do": "move",
+          "direction": "left",
+          "seconds": 1.4
+        },
+        {
+          "do": "move",
+          "direction": "up",
+          "seconds": 0.8
+        }
+      ]
+    },
+    {
+      "title": "Aim",
+      "text": "Aim with the mouse: your gun always points at the cursor.",
+      "goal": "aim",
+      "lead": 1.5,
+      "demo": [
+        {
+          "do": "aim",
+          "x": 0.9,
+          "y": 0.2
+        },
+        {
+          "do": "wait",
+          "seconds": 1.0
+        },
+        {
+          "do": "aim",
+          "x": 0.1,
+          "y": 0.2
+        },
+        {
+          "do": "wait",
+          "seconds": 1.0
+        },
+        {
+          "do": "aim",
+          "x": 0.5,
+          "y": 0.9
+        },
+        {
+          "do": "wait",
+          "seconds": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Shoot",
+      "text": "Hold the left mouse button or the space bar to shoot. Defeat the monster before it reaches you!",
+      "goal": "kill",
+      "setup": [
+        {
+          "do": "monster",
+          "monster": "normal",
+          "x": 0.85,
+          "y": 0.4,
+          "speed": 0.5
+        }
+      ],
+      "demo": [
+        {
+          "do": "aim_nearest"
+        },
+        {
+          "do": "shoot",
+          "seconds": 3.0
+        }
+      ]
+    },
+    {
+      "title": "Weapons",
+      "text": "Press 1, 2 or 3 to change weapon. Each weapon has a damage type: flying monsters resist bullets, strong ones fear fire.",
+      "goal": "weapon",
+      "setup": [
+        {
+          "do": "monster",
+          "monster": "flying",
+          "x": 0.85,
+          "y": 0.4,
+          "speed": 0.4
+        }
+      ],
+      "demo": [
+        {
+          "do": "aim_nearest"
+        },
+        {
+          "do": "weapon",
+          "index": 0
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.0
+        },
+        {
+          "do": "weapon",
+          "index": 1
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.0
+        },
+        {
+          "do": "weapon",
+          "index": 2
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Ways of shooting",
+      "text": "Press F to change the way you shoot: single shot, burst, rapid fire or a circle of bullets.",
+      "goal": "firing",
+      "setup": [
+        {
+          "do": "monster",
+          "monster": "zombie",
+          "x": 0.88,
+          "y": 0.45,
+          "speed": 0.4
+        }
+      ],
+      "demo": [
+        {
+          "do": "aim_nearest"
+        },
+        {
+          "do": "firing",
+          "index": 0
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.0
+        },
+        {
+          "do": "firing",
+          "index": 1
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.2
+        },
+        {
+          "do": "firing",
+          "index": 2
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.2
+        },
+        {
+          "do": "firing",
+          "index": 3
+        },
+        {
+          "do": "shoot",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "title": "Rewards",
+      "text": "Defeated monsters can drop rewards. Walk over them: gold gives points, potions give health.",
+      "goal": "pickup",
+      "setup": [
+        {
+          "do": "reward",
+          "kind": "points",
+          "x": 0.75,
+          "y": 0.5
+        },
+        {
+          "do": "reward",
+          "kind": "health",
+          "x": 0.25,
+          "y": 0.5
+        }
+      ],
+      "demo": [
+        {
+          "do": "move_to",
+          "x": 0.75,
+          "y": 0.5
+        },
+        {
+          "do": "move_to",
+          "x": 0.25,
+          "y": 0.5
+        }
+      ]
+    },
+    {
+      "title": "Power-ups",
+      "text": "Rare colored rewards give a special power: blue shield (invincible for a minute), yellow speed, red attack power.",
+      "goal": "pickup",
+      "setup": [
+        {
+          "do": "reward",
+          "kind": "shield",
+          "x": 0.7,
+          "y": 0.4
+        },
+        {
+          "do": "reward",
+          "kind": "speed",
+          "x": 0.3,
+          "y": 0.4
+        },
+        {
+          "do": "reward",
+          "kind": "power",
+          "x": 0.5,
+          "y": 0.8
+        }
+      ],
+      "demo": [
+        {
+          "do": "move_to",
+          "x": 0.7,
+          "y": 0.4
+        },
+        {
+          "do": "move_to",
+          "x": 0.3,
+          "y": 0.4
+        },
+        {
+          "do": "move_to",
+          "x": 0.5,
+          "y": 0.8
+        }
+      ]
+    },
+    {
+      "title": "Copies",
+      "text": "The purple reward makes copies of you for one minute. They move and shoot together.",
+      "goal": "pickup",
+      "setup": [
+        {
+          "do": "reward",
+          "kind": "copies",
+          "x": 0.65,
+          "y": 0.5
+        }
+      ],
+      "demo": [
+        {
+          "do": "move_to",
+          "x": 0.65,
+          "y": 0.5
+        },
+        {
+          "do": "aim",
+          "x": 0.95,
+          "y": 0.5
+        },
+        {
+          "do": "shoot",
+          "seconds": 2.0
+        }
+      ]
+    },
+    {
+      "title": "Levels",
+      "text": "Every 200 points you reach a harder level of the same world. Pick your world in the menu, or try EXTREME, a hard level played alone. Watch your health at the top left!",
+      "goal": "continue",
+      "hold": 6.0
+    }
+  ]
+}

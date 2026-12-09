@@ -1,0 +1,34 @@
+{
+  "title": "My New Level",
+  "theme": "space",
+  "pace": 1.0,
+  "monsters": {
+    "types": [
+      { "name": "my_alien", "like": "fast", "health": 30, "speed": 160, "attack": 7, "score": 18,
+        "resists": ["laser"], "weak_to": ["fire"] }
+    ],
+    "waves": [
+      { "type": "normal",   "weight": 4, "from": 0 },
+      { "type": "my_alien", "weight": 3, "from": 20 },
+      { "type": "robot",    "weight": 2, "from": 50 }
+    ],
+    "placed": [
+      { "type": "immobile", "x": 0.10, "y": 0.15 },
+      { "type": "my_alien", "x": 0.85, "y": 0.50 }
+    ]
+  },
+  "weapons": [
+    { "name": "My Blaster", "type": "bullet", "damage": 25, "delay": 0.25 },
+    { "name": "My Flame",   "type": "fire",   "damage": 20, "delay": 0.35 },
+    { "name": "My Laser",   "type": "laser",  "damage": 12, "delay": 0.12 }
+  ],
+  "rewards": {
+    "types": [
+      { "name": "My Gem",    "type": "points", "value": 60 },
+      { "name": "My Potion", "type": "health", "value": 25 }
+    ],
+    "placed": [
+      { "reward": "My Potion", "x": 0.50, "y": 0.80 }
+    ]
+  }
+}
