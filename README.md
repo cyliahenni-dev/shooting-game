@@ -6,5 +6,6 @@
 * `tp4/` : TP4, MVC architecture: `model/` (game rules), `view/` (drawing, themes, sounds), `controller/` (input and main loop), with image and sound assets for three themes (desert, forest, space).
 * `tp5/` : TP5, creational design patterns on top of the MVC game: Factory Method (monster factories), Abstract Factory (worlds: forest, desert, space), Builder (the Extreme level), with the matching tests.
 * `tp6/` : TP6, behavioural and structural patterns: Strategy (firing methods: single, burst, rapid, circular), Decorator (temporary abilities: shield, speed, power), Composite (the player and its copies used as one player or as separate players), with the matching tests.
+* `tp7/` : TP7, Command pattern (an interactive tutorial read from `data/tutorial.json`, with a demo mode and a practice mode) and levels described by JSON files in `data/levels/` (the Builder reads a file: adding a level needs no code change; example levels Dragon Canyon and Haunted Woods with a new haunted theme), with the matching tests.
 
-For TP2 to TP6: `cd tp2` (or tp3, tp4, tp5, tp6), then `pip install -r requirements.txt`, `python main.py` to play and `pytest` to run the tests.
+For TP2 to TP7: `cd tp2` (or tp3 ... tp7), then `pip install -r requirements.txt`, `python main.py` to play and `pytest` to run the tests.
