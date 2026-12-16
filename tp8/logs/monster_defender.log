@@ -1,0 +1,711 @@
+2026-12-16 08:33:54 | APP_START   | logging woven into 9 methods
+2026-12-16 08:33:54 | GAME_START  | mode=campaign world='Enchanted Forest' level=1 weapon='Acorn Sling'
+2026-12-16 08:34:04 | GAME_START  | mode=campaign world='Haunted Woods' level=1 weapon='Silver Stake'
+2026-12-16 08:34:04 | SHOT        | weapon='Silver Stake' method='Single shot' bullets=1
+2026-12-16 08:34:20 | APP_START   | logging woven into 9 methods
+2026-12-16 08:34:21 | GAME_START  | mode=campaign world='Enchanted Forest' level=1 weapon='Acorn Sling'
+2026-12-16 08:34:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:23 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:24 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=5/30
+2026-12-16 08:34:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:24 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/30
+2026-12-16 08:34:24 | DEFEATED    | monster='Fast Monster' points=+10 score=10
+2026-12-16 08:34:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:29 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:34:29 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:34:29 | DEFEATED    | monster='Normal Monster' points=+10 score=20
+2026-12-16 08:34:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:32 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:34:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:32 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:34:32 | DEFEATED    | monster='Normal Monster' points=+10 score=30
+2026-12-16 08:34:35 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:35 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 08:34:35 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:36 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 08:34:36 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:36 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 08:34:36 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:36 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 08:34:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:37 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 08:34:37 | DEFEATED    | monster=Zombie points=+20 score=50
+2026-12-16 08:34:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:39 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 08:34:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:39 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 08:34:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:40 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 08:34:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:40 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 08:34:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:41 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 08:34:41 | DEFEATED    | monster=Zombie points=+20 score=70
+2026-12-16 08:34:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:43 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=55/80
+2026-12-16 08:34:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:43 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=30/80
+2026-12-16 08:34:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:44 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=5/80
+2026-12-16 08:34:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:44 | PLAYER_HURT | who=player damage=10 hp=90/100
+2026-12-16 08:34:44 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=0/80
+2026-12-16 08:34:44 | DEFEATED    | monster='Immobile Monster' points=+10 score=80
+2026-12-16 08:34:47 | REWARD      | reward='Healing potion' health +25
+2026-12-16 08:34:47 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:48 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=27.5/40
+2026-12-16 08:34:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:49 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=15/40
+2026-12-16 08:34:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:49 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=2.5/40
+2026-12-16 08:34:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:50 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/40
+2026-12-16 08:34:50 | DEFEATED    | monster='Flying Monster' points=+10 score=90
+2026-12-16 08:34:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:51 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:34:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:52 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:34:52 | DEFEATED    | monster='Normal Monster' points=+10 score=100
+2026-12-16 08:34:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:54 | REWARD      | reward='Gold coin' points +50
+2026-12-16 08:34:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:34:56 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:34:56 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:34:56 | DEFEATED    | monster='Normal Monster' points=+10 score=160
+2026-12-16 08:34:59 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:00 | HIT         | monster=Dragon weapon=bullet damage=25 hp=85/110
+2026-12-16 08:35:00 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:00 | HIT         | monster=Dragon weapon=bullet damage=25 hp=60/110
+2026-12-16 08:35:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:01 | HIT         | monster=Dragon weapon=bullet damage=25 hp=35/110
+2026-12-16 08:35:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:01 | HIT         | monster=Dragon weapon=bullet damage=25 hp=10/110
+2026-12-16 08:35:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:01 | HIT         | monster=Dragon weapon=bullet damage=25 hp=0/110
+2026-12-16 08:35:01 | DEFEATED    | monster=Dragon points=+40 score=200
+2026-12-16 08:35:01 | LEVEL_UP    | level=2 world='Enchanted Forest' score=200
+2026-12-16 08:35:02 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=125/150
+2026-12-16 08:35:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=100/150
+2026-12-16 08:35:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=75/150
+2026-12-16 08:35:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=50/150
+2026-12-16 08:35:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:07 | HIT         | monster=Zombie weapon=bullet damage=25 hp=25/150
+2026-12-16 08:35:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:07 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/150
+2026-12-16 08:35:07 | DEFEATED    | monster=Zombie points=+20 score=220
+2026-12-16 08:35:09 | PLAYER_HURT | who=player damage=10 hp=90/100
+2026-12-16 08:35:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:10 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=75/100
+2026-12-16 08:35:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:11 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=50/100
+2026-12-16 08:35:11 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=25/100
+2026-12-16 08:35:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:12 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=0/100
+2026-12-16 08:35:12 | DEFEATED    | monster='Immobile Monster' points=+10 score=230
+2026-12-16 08:35:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:15 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=37.5/50
+2026-12-16 08:35:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=113/138
+2026-12-16 08:35:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=88/138
+2026-12-16 08:35:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=63/138
+2026-12-16 08:35:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:17 | HIT         | monster=Dragon weapon=bullet damage=25 hp=38/138
+2026-12-16 08:35:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:18 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=25/50
+2026-12-16 08:35:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:18 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=12.5/50
+2026-12-16 08:35:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:18 | HIT         | monster=Dragon weapon=bullet damage=25 hp=13/138
+2026-12-16 08:35:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:19 | HIT         | monster=Dragon weapon=bullet damage=25 hp=0/138
+2026-12-16 08:35:19 | DEFEATED    | monster=Dragon points=+40 score=270
+2026-12-16 08:35:19 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:19 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=37/62
+2026-12-16 08:35:19 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:20 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:22 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=12/62
+2026-12-16 08:35:22 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/62
+2026-12-16 08:35:22 | DEFEATED    | monster='Normal Monster' points=+10 score=280
+2026-12-16 08:35:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:22 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/50
+2026-12-16 08:35:22 | DEFEATED    | monster='Flying Monster' points=+10 score=290
+2026-12-16 08:35:23 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:23 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=37/62
+2026-12-16 08:35:23 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:23 | HIT         | monster=Zombie weapon=bullet damage=25 hp=125/150
+2026-12-16 08:35:23 | HIT         | monster=Zombie weapon=bullet damage=25 hp=100/150
+2026-12-16 08:35:23 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:24 | HIT         | monster=Zombie weapon=bullet damage=25 hp=75/150
+2026-12-16 08:35:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:24 | HIT         | monster=Zombie weapon=bullet damage=25 hp=50/150
+2026-12-16 08:35:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:24 | HIT         | monster=Zombie weapon=bullet damage=25 hp=25/150
+2026-12-16 08:35:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:24 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=37/62
+2026-12-16 08:35:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:25 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=12/62
+2026-12-16 08:35:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:25 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/62
+2026-12-16 08:35:25 | DEFEATED    | monster='Normal Monster' points=+10 score=300
+2026-12-16 08:35:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:26 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/150
+2026-12-16 08:35:26 | DEFEATED    | monster=Zombie points=+20 score=320
+2026-12-16 08:35:26 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:26 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:26 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=12/62
+2026-12-16 08:35:26 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:26 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/62
+2026-12-16 08:35:26 | DEFEATED    | monster='Normal Monster' points=+10 score=330
+2026-12-16 08:35:27 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:27 | REWARD      | reward='Gold coin' points +50
+2026-12-16 08:35:28 | REWARD      | reward='Gold coin' points +50
+2026-12-16 08:35:28 | LEVEL_UP    | level=3 world='Enchanted Forest' score=430
+2026-12-16 08:35:30 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:30 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=50/75
+2026-12-16 08:35:30 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:35:30 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/75
+2026-12-16 08:35:31 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:31 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=3.8/75
+2026-12-16 08:35:32 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=0/75
+2026-12-16 08:35:32 | DEFEATED    | monster='Normal Monster' points=+10 score=440
+2026-12-16 08:35:35 | PLAYER_HURT | who=player damage=10 hp=80/100
+2026-12-16 08:35:36 | PLAYER_HURT | who=player damage=10 hp=70/100
+2026-12-16 08:35:36 | PLAYER_HURT | who=player damage=10 hp=60/100
+2026-12-16 08:35:36 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:36 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=53.8/75
+2026-12-16 08:35:36 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=32.6/75
+2026-12-16 08:35:37 | PLAYER_HURT | who=player damage=10 hp=50/100
+2026-12-16 08:35:37 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:37 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=11.4/75
+2026-12-16 08:35:37 | REWARD      | reward='Healing potion' health +25
+2026-12-16 08:35:40 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:40 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=53.8/75
+2026-12-16 08:35:40 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=32.6/75
+2026-12-16 08:35:40 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=11.4/75
+2026-12-16 08:35:40 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=0/75
+2026-12-16 08:35:41 | DEFEATED    | monster='Normal Monster' points=+10 score=450
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=0/75
+2026-12-16 08:35:41 | DEFEATED    | monster='Normal Monster' points=+10 score=460
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=53.8/75
+2026-12-16 08:35:41 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=32.6/75
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=11.4/75
+2026-12-16 08:35:41 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=0/75
+2026-12-16 08:35:41 | DEFEATED    | monster='Normal Monster' points=+10 score=470
+2026-12-16 08:35:43 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:43 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=53.8/75
+2026-12-16 08:35:43 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=32.6/75
+2026-12-16 08:35:43 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=11.4/75
+2026-12-16 08:35:43 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:43 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=0/75
+2026-12-16 08:35:43 | DEFEATED    | monster='Normal Monster' points=+10 score=480
+2026-12-16 08:35:44 | HIT         | monster=Zombie weapon=bullet damage=21.2 hp=158.8/180
+2026-12-16 08:35:44 | HIT         | monster=Zombie weapon=bullet damage=21.2 hp=137.6/180
+2026-12-16 08:35:45 | REWARD      | reward='Gold coin' points +50
+2026-12-16 08:35:45 | PLAYER_HURT | who=player damage=10 hp=65/100
+2026-12-16 08:35:46 | REWARD      | reward='Healing potion' health +25
+2026-12-16 08:35:46 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:47 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:49 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:49 | HIT         | monster='Strong Monster' weapon=bullet damage=10.6 (resisted) hp=214.4/225
+2026-12-16 08:35:49 | HIT         | monster='Strong Monster' weapon=bullet damage=10.6 (resisted) hp=203.8/225
+2026-12-16 08:35:50 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:50 | HIT         | monster='Fast Monster' weapon=bullet damage=21.2 hp=23.8/45
+2026-12-16 08:35:50 | HIT         | monster='Fast Monster' weapon=bullet damage=21.2 hp=2.6/45
+2026-12-16 08:35:50 | PLAYER_HURT | who=player damage=8 hp=82/100
+2026-12-16 08:35:50 | HIT         | monster='Fast Monster' weapon=bullet damage=21.2 hp=0/45
+2026-12-16 08:35:50 | DEFEATED    | monster='Fast Monster' points=+10 score=540
+2026-12-16 08:35:50 | REWARD      | reward='Gold coin' points +50
+2026-12-16 08:35:51 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:54 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:55 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:55 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=49.4/60
+2026-12-16 08:35:55 | PLAYER_HURT | who=player damage=10 hp=72/100
+2026-12-16 08:35:55 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=38.8/60
+2026-12-16 08:35:55 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=28.2/60
+2026-12-16 08:35:57 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:58 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:58 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=53.8/75
+2026-12-16 08:35:59 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=32.6/75
+2026-12-16 08:35:59 | HIT         | monster='Normal Monster' weapon=bullet damage=21.2 hp=11.4/75
+2026-12-16 08:35:59 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:35:59 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=17.6/60
+2026-12-16 08:35:59 | PLAYER_HURT | who=player damage=10 hp=62/100
+2026-12-16 08:36:00 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=7/60
+2026-12-16 08:36:00 | HIT         | monster='Flying Monster' weapon=bullet damage=10.6 (resisted) hp=49.4/60
+2026-12-16 08:36:00 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:36:00 | HIT         | monster='Strong Monster' weapon=bullet damage=10.6 (resisted) hp=193.2/225
+2026-12-16 08:36:02 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:36:04 | SHOT        | weapon='Acorn Sling' method='Burst fire' bullets=1
+2026-12-16 08:36:13 | PLAYER_HURT | who=player damage=10 hp=52/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=10 hp=42/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=10 hp=32/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=10 hp=22/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=10 hp=12/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=10 hp=2/100
+2026-12-16 08:36:14 | PLAYER_HURT | who=player damage=2 hp=0/100
+2026-12-16 08:36:14 | GAME_OVER   | score=590 level=3
+2026-12-16 08:36:37 | APP_START   | logging woven into 9 methods
+2026-12-16 08:36:38 | GAME_START  | mode=campaign world='Enchanted Forest' level=1 weapon='Acorn Sling'
+2026-12-16 08:37:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:13 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:37:13 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:37:13 | DEFEATED    | monster='Normal Monster' points=+10 score=10
+2026-12-16 08:37:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:17 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:37:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:18 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:37:18 | DEFEATED    | monster='Normal Monster' points=+10 score=20
+2026-12-16 08:37:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:22 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 08:37:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 08:37:22 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 08:37:22 | DEFEATED    | monster='Normal Monster' points=+10 score=30
+2026-12-16 21:21:26 | APP_START   | logging woven into 9 methods
+2026-12-16 21:21:27 | GAME_START  | mode=campaign world='Enchanted Forest' level=1 weapon='Acorn Sling'
+2026-12-16 21:21:33 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:35 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:35 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=5/30
+2026-12-16 21:21:35 | PLAYER_HURT | who=player damage=8 hp=92/100
+2026-12-16 21:21:35 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:35 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/30
+2026-12-16 21:21:35 | DEFEATED    | monster='Fast Monster' points=+10 score=10
+2026-12-16 21:21:35 | REWARD      | reward='Healing potion' health +25
+2026-12-16 21:21:35 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:38 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:38 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:38 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=5/30
+2026-12-16 21:21:38 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:38 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/30
+2026-12-16 21:21:38 | DEFEATED    | monster='Fast Monster' points=+10 score=20
+2026-12-16 21:21:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:42 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:44 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 21:21:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:44 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 21:21:44 | DEFEATED    | monster='Normal Monster' points=+10 score=30
+2026-12-16 21:21:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:47 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:47 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:47 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:47 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=27.5/40
+2026-12-16 21:21:48 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=15/40
+2026-12-16 21:21:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:48 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=2.5/40
+2026-12-16 21:21:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:48 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/40
+2026-12-16 21:21:48 | DEFEATED    | monster='Flying Monster' points=+10 score=40
+2026-12-16 21:21:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:51 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 21:21:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:51 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 21:21:51 | DEFEATED    | monster='Normal Monster' points=+10 score=50
+2026-12-16 21:21:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:54 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 21:21:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 21:21:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 21:21:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 21:21:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 21:21:55 | DEFEATED    | monster=Zombie points=+20 score=70
+2026-12-16 21:21:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:56 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:58 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:59 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:59 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 21:21:59 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:21:59 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 21:21:59 | DEFEATED    | monster='Normal Monster' points=+10 score=80
+2026-12-16 21:21:59 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:02 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:03 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 21:22:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:03 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 21:22:03 | DEFEATED    | monster='Normal Monster' points=+10 score=90
+2026-12-16 21:22:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 21:22:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 21:22:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 21:22:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 21:22:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 21:22:06 | DEFEATED    | monster=Zombie points=+20 score=110
+2026-12-16 21:22:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:09 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:10 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=5/30
+2026-12-16 21:22:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:10 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/30
+2026-12-16 21:22:10 | DEFEATED    | monster='Fast Monster' points=+10 score=120
+2026-12-16 21:22:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:14 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=5/30
+2026-12-16 21:22:14 | PLAYER_HURT | who=player damage=8 hp=92/100
+2026-12-16 21:22:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:14 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/30
+2026-12-16 21:22:14 | DEFEATED    | monster='Fast Monster' points=+10 score=130
+2026-12-16 21:22:14 | REWARD      | reward='Healing potion' health +25
+2026-12-16 21:22:14 | REWARD      | reward='Speed boost' power-up speed
+2026-12-16 21:22:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:17 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:18 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/50
+2026-12-16 21:22:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:18 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/50
+2026-12-16 21:22:18 | DEFEATED    | monster='Normal Monster' points=+10 score=140
+2026-12-16 21:22:18 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:21 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:22 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=27.5/40
+2026-12-16 21:22:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:22 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=15/40
+2026-12-16 21:22:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:22 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=2.5/40
+2026-12-16 21:22:22 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:22 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/40
+2026-12-16 21:22:22 | DEFEATED    | monster='Flying Monster' points=+10 score=150
+2026-12-16 21:22:23 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:24 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 21:22:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:24 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 21:22:24 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:25 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 21:22:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:25 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 21:22:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:25 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 21:22:25 | DEFEATED    | monster=Zombie points=+20 score=170
+2026-12-16 21:22:25 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:28 | HIT         | monster=Zombie weapon=bullet damage=25 hp=95/120
+2026-12-16 21:22:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:28 | HIT         | monster=Zombie weapon=bullet damage=25 hp=70/120
+2026-12-16 21:22:28 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:28 | HIT         | monster=Zombie weapon=bullet damage=25 hp=45/120
+2026-12-16 21:22:29 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:29 | HIT         | monster=Zombie weapon=bullet damage=25 hp=20/120
+2026-12-16 21:22:29 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:29 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/120
+2026-12-16 21:22:29 | DEFEATED    | monster=Zombie points=+20 score=190
+2026-12-16 21:22:31 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:31 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:31 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=137.5/150
+2026-12-16 21:22:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:32 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=125/150
+2026-12-16 21:22:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:32 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=112.5/150
+2026-12-16 21:22:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:32 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=100/150
+2026-12-16 21:22:32 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=87.5/150
+2026-12-16 21:22:32 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:33 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=75/150
+2026-12-16 21:22:33 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:33 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=62.5/150
+2026-12-16 21:22:33 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:33 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=50/150
+2026-12-16 21:22:33 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:33 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=37.5/150
+2026-12-16 21:22:33 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:34 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=25/150
+2026-12-16 21:22:34 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:34 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=12.5/150
+2026-12-16 21:22:34 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:34 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=0/150
+2026-12-16 21:22:34 | DEFEATED    | monster='Strong Monster' points=+30 score=220
+2026-12-16 21:22:34 | LEVEL_UP    | level=2 world='Enchanted Forest' score=220
+2026-12-16 21:22:34 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:36 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:36 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:36 | HIT         | monster=Zombie weapon=bullet damage=25 hp=125/150
+2026-12-16 21:22:36 | HIT         | monster=Zombie weapon=bullet damage=25 hp=100/150
+2026-12-16 21:22:36 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:37 | HIT         | monster=Zombie weapon=bullet damage=25 hp=75/150
+2026-12-16 21:22:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:37 | HIT         | monster=Zombie weapon=bullet damage=25 hp=50/150
+2026-12-16 21:22:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:37 | HIT         | monster=Zombie weapon=bullet damage=25 hp=25/150
+2026-12-16 21:22:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:37 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/150
+2026-12-16 21:22:37 | DEFEATED    | monster=Zombie points=+20 score=240
+2026-12-16 21:22:37 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:38 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:38 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:39 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=37/62
+2026-12-16 21:22:39 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:40 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=12/62
+2026-12-16 21:22:40 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/62
+2026-12-16 21:22:40 | DEFEATED    | monster='Normal Monster' points=+10 score=250
+2026-12-16 21:22:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:40 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:41 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:42 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:42 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:42 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=37/62
+2026-12-16 21:22:42 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:42 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=12/62
+2026-12-16 21:22:42 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:43 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=0/62
+2026-12-16 21:22:43 | DEFEATED    | monster='Normal Monster' points=+10 score=260
+2026-12-16 21:22:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:43 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:44 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=13/38
+2026-12-16 21:22:44 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/38
+2026-12-16 21:22:44 | DEFEATED    | monster='Fast Monster' points=+10 score=270
+2026-12-16 21:22:44 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:45 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:45 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:48 | HIT         | monster=Zombie weapon=bullet damage=25 hp=125/150
+2026-12-16 21:22:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:48 | HIT         | monster=Zombie weapon=bullet damage=25 hp=100/150
+2026-12-16 21:22:48 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:48 | HIT         | monster=Zombie weapon=bullet damage=25 hp=75/150
+2026-12-16 21:22:49 | HIT         | monster=Zombie weapon=bullet damage=25 hp=50/150
+2026-12-16 21:22:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:49 | HIT         | monster=Zombie weapon=bullet damage=25 hp=25/150
+2026-12-16 21:22:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:49 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/150
+2026-12-16 21:22:49 | DEFEATED    | monster=Zombie points=+20 score=290
+2026-12-16 21:22:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:49 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:50 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=175.5/188
+2026-12-16 21:22:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:50 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=163/188
+2026-12-16 21:22:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:50 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=150.5/188
+2026-12-16 21:22:50 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:51 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=138/188
+2026-12-16 21:22:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:51 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=125.5/188
+2026-12-16 21:22:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:51 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=113/188
+2026-12-16 21:22:51 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:51 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=100.5/188
+2026-12-16 21:22:52 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=88/188
+2026-12-16 21:22:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:52 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=75.5/188
+2026-12-16 21:22:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:52 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=63/188
+2026-12-16 21:22:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:52 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=50.5/188
+2026-12-16 21:22:52 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:52 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=38/188
+2026-12-16 21:22:53 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:53 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=25.5/188
+2026-12-16 21:22:53 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:53 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=13/188
+2026-12-16 21:22:53 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:53 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=0.5/188
+2026-12-16 21:22:53 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:53 | HIT         | monster='Strong Monster' weapon=bullet damage=12.5 (resisted) hp=0/188
+2026-12-16 21:22:53 | DEFEATED    | monster='Strong Monster' points=+30 score=320
+2026-12-16 21:22:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:54 | HIT         | monster=Zombie weapon=bullet damage=25 hp=125/150
+2026-12-16 21:22:54 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:54 | HIT         | monster=Zombie weapon=bullet damage=25 hp=100/150
+2026-12-16 21:22:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=75/150
+2026-12-16 21:22:55 | PLAYER_HURT | who=player damage=15 hp=85/100
+2026-12-16 21:22:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=50/150
+2026-12-16 21:22:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=25/150
+2026-12-16 21:22:55 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:55 | HIT         | monster=Zombie weapon=bullet damage=25 hp=0/150
+2026-12-16 21:22:55 | DEFEATED    | monster=Zombie points=+20 score=340
+2026-12-16 21:22:55 | REWARD      | reward='Gold coin' points +50
+2026-12-16 21:22:56 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:56 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:56 | PLAYER_HURT | who=player damage=10 hp=75/100
+2026-12-16 21:22:56 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:57 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:57 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:57 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:57 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:58 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:58 | REWARD      | reward='Gold coin' points +50
+2026-12-16 21:22:58 | LEVEL_UP    | level=3 world='Enchanted Forest' score=440
+2026-12-16 21:22:58 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:58 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:58 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:59 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:22:59 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=47.5/60
+2026-12-16 21:23:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:01 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:01 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=35/60
+2026-12-16 21:23:02 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:02 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=22.5/60
+2026-12-16 21:23:02 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:02 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=10/60
+2026-12-16 21:23:02 | PLAYER_HURT | who=player damage=10 hp=65/100
+2026-12-16 21:23:02 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:02 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/60
+2026-12-16 21:23:02 | DEFEATED    | monster='Flying Monster' points=+10 score=450
+2026-12-16 21:23:02 | REWARD      | reward='Gold coin' points +50
+2026-12-16 21:23:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:03 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=95/120
+2026-12-16 21:23:03 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=70/120
+2026-12-16 21:23:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:03 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:03 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=45/120
+2026-12-16 21:23:04 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:04 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=20/120
+2026-12-16 21:23:04 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:04 | HIT         | monster='Immobile Monster' weapon=bullet damage=25 hp=0/120
+2026-12-16 21:23:04 | DEFEATED    | monster='Immobile Monster' points=+10 score=510
+2026-12-16 21:23:04 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:04 | PLAYER_HURT | who=player damage=10 hp=55/100
+2026-12-16 21:23:04 | HIT         | monster=Zombie weapon=bullet damage=25 hp=155/180
+2026-12-16 21:23:04 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:04 | HIT         | monster=Zombie weapon=bullet damage=25 hp=130/180
+2026-12-16 21:23:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=105/180
+2026-12-16 21:23:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=80/180
+2026-12-16 21:23:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=55/180
+2026-12-16 21:23:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:05 | HIT         | monster=Zombie weapon=bullet damage=25 hp=30/180
+2026-12-16 21:23:05 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:06 | HIT         | monster=Zombie weapon=bullet damage=25 hp=5/180
+2026-12-16 21:23:06 | PLAYER_HURT | who=player damage=15 hp=40/100
+2026-12-16 21:23:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:06 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=47.5/60
+2026-12-16 21:23:06 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:06 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=35/60
+2026-12-16 21:23:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:07 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=22.5/60
+2026-12-16 21:23:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:07 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=10/60
+2026-12-16 21:23:07 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:08 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:08 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:08 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/60
+2026-12-16 21:23:08 | DEFEATED    | monster='Flying Monster' points=+10 score=520
+2026-12-16 21:23:08 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:08 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:09 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:09 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:09 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:09 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=47.5/60
+2026-12-16 21:23:09 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:09 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=35/60
+2026-12-16 21:23:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:10 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=22.5/60
+2026-12-16 21:23:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:10 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=10/60
+2026-12-16 21:23:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:10 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:11 | PLAYER_HURT | who=player damage=10 hp=30/100
+2026-12-16 21:23:11 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=0/60
+2026-12-16 21:23:11 | DEFEATED    | monster='Flying Monster' points=+10 score=530
+2026-12-16 21:23:11 | REWARD      | reward='Healing potion' health +25
+2026-12-16 21:23:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:11 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:12 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:13 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:14 | PLAYER_HURT | who=player damage=8 hp=47/100
+2026-12-16 21:23:14 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:14 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=20/45
+2026-12-16 21:23:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:15 | HIT         | monster='Fast Monster' weapon=bullet damage=25 hp=0/45
+2026-12-16 21:23:15 | DEFEATED    | monster='Fast Monster' points=+10 score=540
+2026-12-16 21:23:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:15 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=140/165
+2026-12-16 21:23:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=115/165
+2026-12-16 21:23:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:16 | HIT         | monster=Dragon weapon=bullet damage=25 hp=90/165
+2026-12-16 21:23:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:16 | PLAYER_HURT | who=player damage=10 hp=37/100
+2026-12-16 21:23:16 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=50/75
+2026-12-16 21:23:16 | SHOT        | weapon='Acorn Sling' method='Single shot' bullets=1
+2026-12-16 21:23:16 | HIT         | monster='Flying Monster' weapon=bullet damage=12.5 (resisted) hp=47.5/60
+2026-12-16 21:23:17 | HIT         | monster='Normal Monster' weapon=bullet damage=25 hp=25/75
+2026-12-16 21:23:17 | PLAYER_HURT | who=player damage=10 hp=27/100
+2026-12-16 21:23:18 | PLAYER_HURT | who=player damage=10 hp=17/100
+2026-12-16 21:23:18 | PLAYER_HURT | who=player damage=10 hp=7/100
+2026-12-16 21:23:18 | PLAYER_HURT | who=player damage=7 hp=0/100
+2026-12-16 21:23:18 | GAME_OVER   | score=540 level=3
