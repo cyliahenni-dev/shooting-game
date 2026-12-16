@@ -1,0 +1,34 @@
+{
+  "title": "Dragon Canyon",
+  "theme": "desert",
+  "pace": 0.8,
+  "monsters": {
+    "waves": [
+      { "type": "fast",   "weight": 3, "from": 0 },
+      { "type": "flying", "weight": 3, "from": 0 },
+      { "type": "strong", "weight": 2, "from": 20 },
+      { "type": "dragon", "weight": 3, "from": 30 }
+    ],
+    "placed": [
+      { "type": "dragon", "x": 0.20, "y": 0.15 },
+      { "type": "dragon", "x": 0.80, "y": 0.15 },
+      { "type": "strong", "x": 0.50, "y": 0.85 }
+    ]
+  },
+  "weapons": [
+    { "name": "Sun Lance",   "type": "bullet", "damage": 36, "delay": 0.45 },
+    { "name": "Mirage Bomb", "type": "fire",   "damage": 22, "delay": 0.40 },
+    { "name": "Storm Spark", "type": "laser",  "damage": 15, "delay": 0.10 }
+  ],
+  "rewards": {
+    "types": [
+      { "name": "Golden Scale", "type": "points", "value": 90 },
+      { "name": "Cactus Water", "type": "health", "value": 25 }
+    ],
+    "placed": [
+      { "reward": "Cactus Water", "x": 0.50, "y": 0.20 },
+      { "reward": "Cactus Water", "x": 0.15, "y": 0.80 },
+      { "reward": "Cactus Water", "x": 0.85, "y": 0.80 }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Haunted Woods",
+  "theme": "haunted",
+  "pace": 0.85,
+  "monsters": {
+    "types": [
+      { "name": "ghost",       "like": "normal",   "health": 40,  "speed": 70,  "attack": 8,  "radius": 17, "score": 12,
+        "resists": ["bullet"], "weak_to": ["fire"] },
+      { "name": "wisp",        "like": "fast",     "health": 20,  "speed": 180, "attack": 6,  "radius": 12, "score": 15,
+        "weak_to": ["laser"] },
+      { "name": "banshee",     "like": "flying",   "sprite": "banshee", "health": 45, "speed": 115, "attack": 12, "score": 25,
+        "resists": ["laser"], "weak_to": ["bullet"] },
+      { "name": "scarecrow",   "like": "robot",    "sprite": "scarecrow", "health": 95, "speed": 65, "shoot_delay": 1.6,
+        "score": 35, "weak_to": ["fire"] },
+      { "name": "pumpkin",     "like": "immobile", "health": 90,  "shoot_delay": 1.8, "max_alive": 3, "score": 30,
+        "weak_to": ["fire"] },
+      { "name": "grave_golem", "like": "strong",   "health": 170, "speed": 48,  "attack": 24, "radius": 28, "score": 40,
+        "weak_to": ["laser"] }
+    ],
+    "waves": [
+      { "type": "ghost",       "weight": 5, "from": 0 },
+      { "type": "zombie",      "weight": 3, "from": 0 },
+      { "type": "wisp",        "weight": 2, "from": 15 },
+      { "type": "banshee",     "weight": 2, "from": 30 },
+      { "type": "pumpkin",     "weight": 1, "from": 40 },
+      { "type": "scarecrow",   "weight": 2, "from": 55 },
+      { "type": "grave_golem", "weight": 1, "from": 80 }
+    ],
+    "placed": [
+      { "type": "pumpkin",     "x": 0.12, "y": 0.18 },
+      { "type": "pumpkin",     "x": 0.88, "y": 0.18 },
+      { "type": "ghost",       "x": 0.15, "y": 0.60 },
+      { "type": "ghost",       "x": 0.85, "y": 0.60 },
+      { "type": "grave_golem", "x": 0.50, "y": 0.10 }
+    ]
+  },
+  "weapons": [
+    { "name": "Silver Stake",   "type": "bullet", "damage": 30, "delay": 0.30 },
+    { "name": "Holy Torch",     "type": "fire",   "damage": 26, "delay": 0.38 },
+    { "name": "Spirit Lantern", "type": "laser",  "damage": 13, "delay": 0.10 }
+  ],
+  "rewards": {
+    "types": [
+      { "name": "Soul Gem",   "type": "points", "value": 70 },
+      { "name": "Holy Water", "type": "health", "value": 30 }
+    ],
+    "placed": [
+      { "reward": "Holy Water", "x": 0.50, "y": 0.78 },
+      { "reward": "Soul Gem",   "x": 0.20, "y": 0.22 },
+      { "reward": "Soul Gem",   "x": 0.80, "y": 0.22 }
+    ]
+  }
+}
